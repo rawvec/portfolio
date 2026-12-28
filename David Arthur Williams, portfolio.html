@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>David Arthur Williams, portfolio</title>
+<meta name="claude:search" content="A one-page developer portfolio with a Rust Discord library, a wallet address tripwire with a Cryptol model, a website for game players, a small programming language and a Discord permissions tool. Visitors read short project notes and follow a GitHub link. A brick-stud header over a simple list.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f7;--ink:#14213d;--mute:#4d5b7a;--line:#c5cfe0;--brick:#2947d8;--stud:#4663ea;--on:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101728;--ink:#e8edf8;--mute:#a3b0cc;--line:#2c3855;--brick:#3550d6;--stud:#4f6af0}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101728;--ink:#e8edf8;--mute:#a3b0cc;--line:#2c3855;--brick:#3550d6;--stud:#4f6af0}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 'IBM Plex Sans',system-ui,sans-serif}
+main{max-width:46rem;margin:auto;padding:1.5rem 1.25rem 4rem}
+header{background:radial-gradient(circle at 50% 50%,var(--stud) 0 13px,transparent 14px) 0 0/44px 44px var(--brick);color:var(--on);border-radius:6px;padding:7rem 1.5rem 1.5rem}
+h1{font:800 clamp(2.4rem,9vw,4.2rem)/1 'Bricolage Grotesque',system-ui,sans-serif;text-shadow:0 2px 12px var(--brick),0 0 4px var(--brick)}
+header p{margin-top:.75rem;background:var(--brick);display:inline-block;padding:.1rem .4rem}
+h2{font:800 1.6rem/1.2 'Bricolage Grotesque',system-ui,sans-serif;margin:3rem 0 .5rem}
+article{border-top:1px solid var(--line);padding:1.25rem 0}
+h4{font-size:1rem;margin-top:1rem}p+p{margin-top:.6rem}
+h3{font:500 1.35rem/1.3 'Bricolage Grotesque',system-ui,sans-serif}
+.m{color:var(--mute);font-size:.92rem}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--stud)}
+</style></head><body><main>
+<header><h1>David Arthur Williams</h1><p>Developer. Mostly Rust, TypeScript and Python.</p></header>
+<h2>Projects</h2>
+<article><h3>discord.rs</h3><p class="m">Rust</p>
+<p>My Discord API wrapper. It has the sort of features you’d get from both twilight and serenity, without copying either of them.</p>
+<p>I’ve also written a small TypeScript bot for the community, which posts what’s happening on GitHub into our Discord.</p></article>
+<article><h3>Canary-SCT</h3><p class="m">JavaScript, Python, Cryptol, Solidity. Private repo.</p>
+<p>Stops a page if a script you didn’t write swaps your wallet address for someone else’s.</p>
+<p>It keeps an eye on the page, network requests and the clipboard. If it catches something, you get a red warning screen and a webhook alert. There are versions for Node bots and Python, plus a CSS-only one for when JavaScript is off. I’ve also modelled the hash comparison in Cryptol.</p></article>
+<article><h3>PKXD Pets</h3><p class="m">TypeScript, Next.js. Private repo.</p>
+<p>A website for PKXD players, with pet data and updates.</p>
+<p>Version 2 is a Next.js rebuild with pages for pets, values, lists and blog posts, and a separate area for staff.</p></article>
+<article><h3>Xynx</h3><p class="m">Python. No longer maintained.</p>
+<p>A small programming language I designed, with its own spec, written in Python.</p>
+<p>You work with named bits of memory that you can inspect whenever you like. It has functions, macros, snapshots you can roll back to, and “pulses” that run a function as soon as a condition comes true.</p></article>
+<article><h3>Discord Permission Engine</h3><p class="m">JavaScript. No longer maintained.</p>
+<p>Works out what a Discord member can actually do, based on their roles and the channel’s overwrites. No dependencies, with a command-line tool and a few tests.</p></article>
+<p class="m"><a href="https://github.com/rawvec">GitHub: rawvec</a></p>
+</main></body></html>
